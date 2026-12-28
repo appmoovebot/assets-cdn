@@ -316,3 +316,4 @@ corrupted_obj = null;
     console.log('after wasm_func');
   } catch (e) { try { console.log('ERRLINE ' + e.message); } catch(x){} }
 })();
+
